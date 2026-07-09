@@ -1,34 +1,62 @@
-# React + TypeScript + Vite
+# 🚗 Simulador de Controle de Velocidade
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Um projeto simples desenvolvido com **React**, **TypeScript** e **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## 📷 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Inserir a velocidade do veículo.
+* Exibir a velocidade informada.
+* Exibir uma mensagem de acordo com a velocidade:
 
-## React Compiler
+  * ✅ **Até 41 km/h:** Boa viagem.
+  * ⚠️ **Entre 42 e 45 km/h:** Atenção, próximo ao limite de velocidade.
+  * 🚨 **46 km/h ou mais:** Motorista multado por excesso de velocidade.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🛠️ Tecnologias utilizadas
 
-Note: This will impact Vite dev & build performances.
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
 
-## Expanding the Oxlint configuration
+## 📚 Conceitos praticados
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+* Criação de componentes reutilizáveis.
+* Utilização de **Props**.
+* Gerenciamento de estado com `useState`.
+* Eventos de formulário (`onChange`).
+* Tipagem com TypeScript.
+* Renderização condicional utilizando operadores ternários.
+* Estilização com Tailwind CSS.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## ▶️ Como executar o projeto
+
+1. Clone o repositório:
+
+```bash
+git clone <url-do-repositorio>
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+2. Acesse a pasta do projeto:
+
+```bash
+cd nome-do-projeto
+```
+
+3. Instale as dependências:
+
+```bash
+npm install
+```
+
+4. Execute a aplicação:
+
+```bash
+npm run dev
+```
+
+5. Abra o navegador no endereço informado pelo Vite (geralmente `http://localhost:5173`).
+
+## 🎯 Objetivo
+
+Este projeto foi desenvolvido com fins de estudo para reforçar conhecimentos em React e TypeScript por meio de um exemplo simples.
